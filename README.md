@@ -1,5 +1,5 @@
 
-# ☕ Coffee Shop Sales Analysis - Excel Dashboard
+# Coffee Shop Sales Analysis - Excel Dashboard
 
 ## Présentation du Projet
 Ce projet consiste en une analyse de données complète (End-to-End) réalisée sur Excel. L'objectif est de transformer des données de ventes brutes d'une enseigne de café en un outil de pilotage stratégique (Dashboard) permettant d'analyser la performance commerciale sur la période 2019-2022.
@@ -32,13 +32,13 @@ L'analyse couvre les dimensions clés du business : **la rentabilité, la segmen
 ## Aperçu du Dashboard
 *![dashboard](dashboard_main.PNG)*
 
-## 📂 Structure des fichiers
+## Structure des fichiers
 * `MadaniCHAIB_CoffeeShop_Project.xlsx` : Fichier principal (Données + TCD + Dashboard).
 * `orders.csv` : Historique des transactions (Table de faits).
 * `products.csv` : Référentiel produits et prix.
 * `customers.csv` : Base de données clients et fidélité.
 
-## ℹ️ Source des données
+## Source des données
 Le jeu de données utilisé pour ce projet est **fictif**. Il a été conçu pour simuler un environnement business réel. Pour cela, je me suis aidé de la plateforme [Kaggle](https://www.kaggle.com/).
 
 
