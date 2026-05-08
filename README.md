@@ -21,7 +21,7 @@ L'analyse couvre les dimensions clés du business : **la rentabilité, la segmen
 * **Dashboard Interactif :** Création d'un centre de commande visuel avec graphiques dynamiques.
 * **Segments (Slicers) :** Mise en place de filtres interactifs par Date, Type de Café et surtout par **`Loyalty Card`** pour comparer le comportement des clients membres du programme de fidélité.
 
-## Insights Business (Analyses extraites)
+## Insights Business
 
 * **Performance Globale :** Le chiffre d'affaires total sur la période s'élève à **45 134,25 $**.
 * **Leader du Marché :** Les **États-Unis** dominent largement les ventes avec **35 638,88 $** (environ 79% du CA total).
@@ -30,8 +30,7 @@ L'analyse couvre les dimensions clés du business : **la rentabilité, la segmen
 * **Top Client :** Identification de **Allis Wilmore** comme le client le plus important (317,07 $ de CA).
 
 ## Aperçu du Dashboard
-*(Ajoutez une capture d'écran de votre dashboard ici)*
-![Capture d'écran du Dashboard](dashboard_main.png)
+*![dashboard](dashboard_main.PNG)*
 
 ## 📂 Structure des fichiers
 * `MadaniCHAIB_CoffeeShop_Project.xlsx` : Fichier principal (Données + TCD + Dashboard).
@@ -40,4 +39,9 @@ L'analyse couvre les dimensions clés du business : **la rentabilité, la segmen
 * `customers.csv` : Base de données clients et fidélité.
 
 ## ℹ️ Source des données
-Le jeu de données utilisé pour ce projet est **fictif**. Il a été conçu pour simuler un environnement business réel. Pour cela, je me suis aidé de la plateforme**[Kaggle](https://www.kaggle.com/)**.
+Le jeu de données utilisé pour ce projet est **fictif**. Il a été conçu pour simuler un environnement business réel. Pour cela, je me suis aidé de la plateforme [Kaggle](https://www.kaggle.com/).
+
+
+**Je vous remercie pour votre attention**
+
+*Madani CHAIB*
